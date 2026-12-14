@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+opencv-python
+Pillow
+requests
+tensorflow
+scikit-learn
+kaggle
+tqdm
+imbalanced-learn
+Flask
